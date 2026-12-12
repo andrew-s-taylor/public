@@ -1,0 +1,2 @@
+# Signed PowerShell scripts: never convert line endings or the Authenticode signature breaks
+*.ps1 -text
